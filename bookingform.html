@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking Form</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Optional for custom styles -->
+    <style>
+        body{
+           /* 1. Blue to Purple Linear Gradient  
+background: linear-gradient(to right, #00c6ff, #0072ff); */
+
+/* 2. Sunset Gradient (Orange to Pink)  
+background: linear-gradient(to right, #ff7e5f, #feb47b); */
+
+/* 3. Green to Yellow Linear Gradient  
+background: linear-gradient(to right, #56ab2f, #a8e063); */
+
+/* 4. Pink to Blue Radial Gradient  
+background: radial-gradient(circle, #ff9a9e, #fad0c4); */
+
+/* 5. Red to Blue (Diagonal) Linear Gradient  
+background: linear-gradient(45deg, #ff0047, #6a00ff); */
+
+/* 6. Purple to Blue (Radial Gradient)  
+background: radial-gradient(circle, #8e44ad, #3498db); */
+
+/* 7. Teal to Blue Gradient  
+background: linear-gradient(to right, #1d976c, #93f9b9); */
+
+/* 8. Gold to Orange Gradient  
+background: linear-gradient(to right, #f7b731, #f2c94c); */
+
+/* 9. Purple to Pink Gradient  
+background: linear-gradient(to right, #9b59b6, #ff7f7f); */
+
+/* 10. Blue to Green Gradient (Diagonal)  
+background: linear-gradient(135deg, #00c6ff, #0072ff, #0f9b8e); */
+
+/* 11. Peach to Yellow Gradient  
+background: linear-gradient(to right, #ffafbd, #ffc3a0); */
+
+/* 12. Red to Yellow Gradient  
+background: linear-gradient(to right, #ff416c, #ff4b2b); */
+
+/* 13. Pink to Purple Gradient (Vertical)  
+background: linear-gradient(to top, #ff6a00, #ee0979); */
+
+/* 14. Bright Yellow to Dark Blue (Horizontal)  
+background: linear-gradient(to left, #fceabb, #f8b500); */
+
+/* 15. Night Sky Gradient (Black to Dark Blue)  
+background: linear-gradient(to right, #000428, #004e92); */
+
+/* 16. Fuchsia to Blue Gradient  
+background: linear-gradient(to right, #9b1d20, #4e6b91); */
+
+/* 17. Coral to Purple Gradient  
+background: linear-gradient(to right, #ff7e5f, #feb47b); */
+
+/* 18. Mint Green to Pale Blue Gradient  
+background: linear-gradient(to right, #00bfae, #76d7c4); */
+
+/* 19. Turquoise to Light Yellow Gradient  
+background: linear-gradient(to right, #00bcd4, #ffeb3b); */
+
+/* 20. Black to Transparent Gradient  
+background: linear-gradient(to bottom, #000000, transparent); */
+
+/* 21. Pink to White Gradient  
+background: linear-gradient(to top, #ff6ec7, #ff9a9e); */
+
+/* 22. Violet to Blue Gradient  */
+background: linear-gradient(to right, #8a2be2, #7b68ee); 
+        }
+        button{
+            background: linear-gradient(to right, #9b59b6, #f46a6a);
+            width: 100px;
+            height: 38px;
+            border-radius: 22px;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <center><h2>Book Your Travel</h2></center>
+   
+    <form action="msg.html" method="GET">
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <label for="first_name">First Name:</label>
+            <input type="text" id="first_name" name="first_name" placeholder="Enter First Name"><br><br>
+
+            <label for="last_name">Last Name:</label>
+            <input type="text" id="last_name" name="last_name" placeholder="Enter Last Name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="123-456-7890" required><br><br>
+        </fieldset>
+        <br/> <br/>
+
+        <!-- Travel Details -->
+        <fieldset>
+            <legend><b>Travel Details</b></legend>
+
+            <label for="destination">Destination:</label>
+            <select id="destination" name="destination" required>
+                <option value="paris">Paris</option>
+                <option value="rome">Rome</option>
+                <option value="new_york">New York</option>
+                <option value="tokyo">Tokyo</option>
+                <option value="london">London</option>
+            </select><br><br>
+
+            <label for="departure_date">Departure Date:</label>
+            <input type="date" id="departure_date" name="departure_date" required><br><br>
+
+            <label for="return_date">Return Date:</label>
+            <input type="date" id="return_date" name="return_date" required><br><br>
+
+            <label for="travel_class">Travel Class:</label>
+            <select id="travel_class" name="travel_class" required>
+                <option value="economy">Economy</option>
+                <option value="business">Business</option>
+                <option value="first_class">First Class</option>
+            </select><br><br>
+        </fieldset>
+        <br/> <br/>
+
+        <!-- Payment Information -->
+        <fieldset>
+            <legend><b>Payment Information</b></legend>
+
+            <label for="credit_card_number">Credit Card Number:</label>
+            <input type="text" id="credit_card_number" name="credit_card_number" pattern="\d{16}" placeholder="1234 5678 9101 1121" required><br><br>
+
+            <label for="expiry_date">Expiry Date:</label>
+            <input type="month" id="expiry_date" name="expiry_date" required><br><br>
+
+            <label for="cvv">CVV:</label>
+            <input type="text" id="cvv" name="cvv" pattern="\d{3}" placeholder="123" required><br><br>
+
+            <label for="billing_address">Billing Address:</label>
+            <textarea id="billing_address" name="billing_address" placeholder="Enter your Address" rows="4" cols="50" required></textarea><br><br>
+        </fieldset>
+        <br/> <br/>
+        
+        <!-- Submit Button -->
+        <button type="submit">Book Travel</button>
+
+    </form>
+<br/> <br/>
+</body>
+</html>
